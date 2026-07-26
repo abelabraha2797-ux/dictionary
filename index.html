@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="English-Tigrinya offline dictionary"
+    >
+
+    <title>English–Tigrinya Dictionary</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+
+</head>
+
+
+<body>
+
+
+<header class="header">
+
+    <div class="header-content">
+
+        <h1>
+            English–Tigrinya Dictionary
+        </h1>
+
+
+        <div class="header-buttons">
+
+            <button
+                id="favoritesButton"
+                class="header-button"
+                type="button"
+            >
+                ⭐ Favorites
+            </button>
+
+
+            <button
+                id="backButton"
+                class="header-button"
+                type="button"
+                style="display: none;"
+            >
+                ← Dictionary
+            </button>
+
+
+            <button
+                id="themeButton"
+                class="icon-button"
+                type="button"
+                aria-label="Toggle dark mode"
+            >
+                🌙
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<main class="container">
+
+
+    <section class="search-section">
+
+
+        <div class="search-box">
+
+
+            <span class="search-icon">
+                🔍
+            </span>
+
+
+            <input
+                id="searchInput"
+                type="search"
+                placeholder="Search English or Tigrinya..."
+                autocomplete="off"
+                spellcheck="false"
+            >
+
+
+            <button
+                id="clearButton"
+                class="clear-button"
+                type="button"
+                aria-label="Clear search"
+            >
+                ×
+            </button>
+
+
+        </div>
+
+
+        <div class="search-info">
+
+            <span id="status">
+                Loading dictionary...
+            </span>
+
+        </div>
+
+
+    </section>
+
+
+
+    <section
+        id="results"
+        class="results"
+    >
+
+        <div class="welcome">
+
+            <div class="welcome-icon">
+                📖
+            </div>
+
+
+            <h2>
+                Welcome
+            </h2>
+
+
+            <p>
+                Search for an English or Tigrinya word
+                to see its meaning.
+            </p>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+
+<footer class="footer">
+
+    <p>
+        English–Tigrinya Dictionary
+    </p>
+
+</footer>
+
+
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
